@@ -1,16 +1,25 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**Ayhamkhas/AyhamKhas** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Mohamed Ayham Jelassi**, a Computer Engineering graduate and incoming M.Sc. student in Computer Science at **Istanbul Technical University (ITU)**.
 
-Here are some ideas to get you started:
+My research interests lie at the intersection of **Deep Learning**, **Computer Vision**, and **Medical Image Analysis**, with a long-term goal of contributing to **Self-Supervised Learning (SSL)** methods for medical imaging.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy understanding how AI works beneath high-level frameworks by implementing algorithms from scratch, studying the mathematics behind them, and reproducing research papers.
+
+Previously, I co-authored an IEEE Access publication on motion planning for soft growing robots, where I worked on improving classical search algorithms. I'm now transitioning toward modern deep learning research and building a public record of my learning journey through this roadmap.
+
+### Research Interests
+
+- 🧠 Deep Learning
+- 👁️ Computer Vision
+- 🩺 Medical Image Analysis
+- 🔬 Self-Supervised Learning
+- 🤖 Artificial Intelligence
+
+### Current Focus
+
+- Building Deep Learning from first principles
+- Reading and reproducing research papers
+- Developing an end-to-end AI research portfolio
+
+Always open to learning, collaboration, and research opportunities.
