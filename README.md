@@ -4,7 +4,7 @@
 
 I’m **Mohamed Ayham Jelassi**, a computer engineering graduate in Istanbul. I want to study how self-supervised learning can help vision models learn from medical scans when only a small fraction have expert annotations.
 
-Right now I’m working through [**Deep Learning Foundations**](https://github.com/AyhamJelassi/phase-01-deep-learning-foundations). I’m implementing neural networks from scratch with NumPy and PyTorch to understand how the math translates into code.
+Right now I’m implementing neural networks from scratch with NumPy and PyTorch to understand how the math translates into code.
 
 ## Can a tumor classifier generalize to a new hospital?
 
