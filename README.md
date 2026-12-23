@@ -1,72 +1,28 @@
-# 👋 Hi, I'm Mohamed Ayham Jelassi
+![Ayham Jelassi · Computer vision and self-supervised learning · Istanbul, Türkiye](./header.png)
 
-🎓 Incoming **M.Sc. Student in Computer Science** at **Istanbul Technical University (ITU)**
-💻 Computer Engineering Graduate
-📍 Based in Istanbul, Türkiye
+## How much can a model learn before we give it labels?
 
----
+I’m **Mohamed Ayham Jelassi**, a computer engineering graduate in Istanbul. I want to study how self-supervised learning can help vision models learn from medical scans when only a small fraction have expert annotations.
 
-## 🚀 About Me
+Right now I’m working through [**Deep Learning Foundations**](https://github.com/AyhamJelassi/phase-01-deep-learning-foundations). I’m implementing neural networks from scratch with NumPy and PyTorch to understand how the math translates into code.
 
-I'm passionate about **Artificial Intelligence**, with a primary focus on **Deep Learning**, **Computer Vision**, and **Medical Image Analysis**.
+## From search trees to moving pieces
 
-My long-term research goal is to contribute to **Self-Supervised Learning (SSL)** methods that improve medical imaging systems and make AI models less dependent on large labeled datasets.
+[**Smart Chess**](https://github.com/AyhamJelassi/Smart-Chess) · `C++` `Arduino`
 
-I enjoy understanding algorithms from first principles rather than treating machine learning as a black box. My work emphasizes implementing models from scratch, studying the underlying mathematics, reproducing research papers, and building reproducible experiments.
+For my graduation project, I built a chess engine that plays on a physical board. It uses bitboards to generate moves and alpha-beta pruning to cut down the search. Once the engine picks a move, an Arduino-controlled CNC mechanism slides the piece across the board.
 
-Previously, I co-authored an **IEEE Access** publication on motion planning for soft growing robots, where I contributed to improving classical path-planning algorithms. I'm now expanding my research toward modern deep learning and computer vision.
+| More projects | What I explored |
+| :--- | :--- |
+| [**Trading Strategy Optimizer**](https://github.com/AyhamJelassi/Trades-Otpimizer) | How NSGA-II and SPEA2 balance return, risk and win rate when evolving strategies on historical Ethereum data. |
+| [**GreenGrocer**](https://github.com/AyhamJelassi/GreenGrocer) | How to keep a JavaFX storefront and an admin inventory panel in sync as customers check out. |
+| [**LeetCode Warzone**](https://github.com/AyhamJelassi/LeetCode-Warzone) | My collection of algorithm and data structure problems solved in C++. |
 
----
+## Research
 
-## 🔬 Research Interests
+[**Optimized Motion Planners for Virtual-Joint Soft Growing Manipulators in Static Environments**](https://doi.org/10.1109/ACCESS.2026.3684202)  
+*IEEE Access · 2026*
 
-* 🧠 Deep Learning
-* 👁️ Computer Vision
-* 🩺 Medical Image Analysis
-* 🔬 Self-Supervised Learning (SSL)
-* 🤖 Artificial Intelligence
+As a co-author, I worked on improving classical path-planning algorithms for soft growing robots.
 
----
-
-## 📚 Currently Working On
-
-* Building a strong foundation in Deep Learning
-* Implementing neural networks from scratch using NumPy and PyTorch
-* Reading and reproducing influential AI research papers
-* Developing an end-to-end AI research portfolio
-* Preparing for graduate research in Self-Supervised Learning for Medical Image Analysis
-
----
-
-## 🛠️ Technologies
-
-**Languages**
-
-`Python` `C++` `Java` `SQL`
-
-**AI / Data Science**
-
-`PyTorch` `NumPy` `Pandas` `scikit-learn` `Matplotlib` `Weights & Biases`
-
-**Web Development**
-
-`Django` `Bootstrap` `HTML` `CSS` `JavaScript` `PHP` `PostgreSQL`
-
-**Tools**
-
-`Git` `GitHub` `Linux` `MATLAB`
-
----
-
-## 📈 Current Goal
-
-Building a public collection of projects that document my journey from deep learning fundamentals to research-level implementations in Computer Vision and Self-Supervised Learning.
-
----
-
-### 📫 Connect with Me
-
-* GitHub: **github.com/AyhamKhas**
-* LinkedIn: **https://www.linkedin.com/in/ayhamjelassi/**
-
-⭐ *Always open to research collaborations, learning opportunities, and discussions in AI.*
+If you’re working on medical imaging or reproducing a vision paper, I’d love to compare notes. [**Connect on LinkedIn ↗**](https://www.linkedin.com/in/ayhamjelassi/)
