@@ -8,6 +8,7 @@ Right now I’m working through [**Deep Learning Foundations**](https://github.c
 
 ## Can a tumor classifier generalize to a new hospital?
 
+[**camelyon-ssl**](https://github.com/ShamsNsun/camelyon-ssl)
 **Medical Informatics · Istanbul Technical University**  
 `Camelyon17-WILDS` `ResNet-50` `SimCLR`
 
